@@ -1,0 +1,7 @@
+# Versions used in the paper. PyTorch is needed only for the GPU engine (install the CUDA build from pytorch.org);
+# scikit-learn only for the 47 and 94 GB files of synthetic/make_synthetic.py.
+numpy==2.4.4
+scipy==1.17.1
+pandas==3.0.2
+torch==2.11.0
+scikit-learn==1.9.1

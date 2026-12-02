@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+runicon_work*/
+generated/
+true_centers.txt
+*.arff
+*.csv
+!data/sample_clusters.csv
